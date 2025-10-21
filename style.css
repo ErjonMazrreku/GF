@@ -1,0 +1,61 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #fffafc;
+  color: #4a4a4a;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #ffd6e0;
+  padding: 30px;
+  border-bottom: 2px solid #ffb6c1;
+}
+
+h1 {
+  font-size: 2.5em;
+  margin: 0;
+  color: #ff4081;
+}
+
+#countdown {
+  margin: 20px 0;
+  padding: 10px;
+  background: #fff0f5;
+  border-radius: 10px;
+}
+
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 10px;
+  margin: 20px;
+}
+
+.photo-grid img {
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+#guestbook textarea {
+  width: 80%;
+  height: 100px;
+  border-radius: 10px;
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+
+button {
+  background-color: #ff4081;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #ff6fa1;
+}
